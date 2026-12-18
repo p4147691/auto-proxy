@@ -1,11 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "Auto Proxy",
-  "version": "0.1.0",
+  "name": "Auto Proxy + Windows Helper (Preview)",
+  "version": "0.2.0",
   "description": "선택한 사이트만 직접 설정한 프록시로 연결합니다. VPN 서비스는 제공하지 않습니다.",
   "permissions": [
     "proxy",
-    "storage"
+    "storage",
+    "nativeMessaging"
   ],
   "incognito": "not_allowed",
   "action": {
@@ -15,5 +16,10 @@
   "options_ui": {
     "page": "options.html",
     "open_in_tab": true
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArLZCzn+8TZeqTrxbfZ/3WxomGrcTos9pm/ulw6YHzl/Ogv7BvQOsLer3zNo3UD24FSXx60ErrmFACSXqh0htiuOiGHs8nbwyF+Pa159NyGA8LHOCtULfGwe2gZR3kN3usU6i3xNbAWI0dIXMExjPvagImhszy3fdQrb3qqcEsVO86wzxXkXftT63CMZgtsQxecoQCynBzdC2D+1xG+rycH4KEsPoQngtck4ZU5lk89ULnjWiLVoJtoa7l13FTxMuo3hE017RM8T+1LM6UDPg93Hx2aOenOdD/ghkJUZMp2Uapr5vwo2VoePvkr4rOAQ3JSKUfnNqVMNHb0qK2wPs1wIDAQAB",
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
   }
 }
