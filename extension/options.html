@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Auto Proxy 설정</title><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Auto Proxy</h1>
+<p>이미 쓰는 프록시를 연결하세요. VPN이나 프록시 서버는 제공하지 않습니다.</p>
+<p>선택한 사이트와 그 하위 도메인만 프록시를 사용하고, 나머지는 직접 연결합니다. 브라우저 전체가 아닌 현재 Chrome 프로필의 일반 창에만 적용됩니다.</p>
+<form id="settings">
+<label>종류 <select id="type"><option value="socks5">SOCKS5</option><option value="https">HTTPS</option></select></label>
+<label>프록시 호스트 <input id="host" placeholder="proxy.example.test" maxlength="254" autocomplete="off" spellcheck="false"></label>
+<label>포트 <input id="port" inputmode="numeric" placeholder="예: 1080" maxlength="5" autocomplete="off"></label>
+<label>사용할 사이트 (한 줄에 하나) <textarea id="domains" rows="6" maxlength="25500" placeholder="example.test" spellcheck="false"></textarea></label>
+<button id="apply" type="submit">적용하고 켜기</button> <button id="stop" type="button">끄고 이전 설정 되돌리기</button>
+</form><p id="status" aria-live="polite"></p>
+<p><small>프록시가 연결되지 않을 때 선택한 사이트를 자동으로 직접 연결하지 않아요. 이 도구는 프록시 상태를 자동 점검하지 않습니다.</small></p></main><script type="module" src="options.mjs"></script></body></html>

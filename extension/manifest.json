@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Proxy",
+  "version": "0.1.0",
+  "description": "선택한 사이트만 직접 설정한 프록시로 연결합니다. VPN 서비스는 제공하지 않습니다.",
+  "permissions": [
+    "proxy",
+    "storage"
+  ],
+  "incognito": "not_allowed",
+  "action": {
+    "default_title": "Auto Proxy",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
